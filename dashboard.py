@@ -11,7 +11,7 @@ import streamlit as st
 import streamlit_shadcn_ui as ui
 
 BASE = Path(__file__).parent
-# Run final: forecast 5 Nov (identik arsip/5_nov/) dan portofolio window 63/126/252 dalam satu folder
+
 FORECAST_DIR = PORTO_DIR = BASE / "8_nov"
 
 # Warna tetap per seri supaya mudah dibedakan di semua grafik
